@@ -4,7 +4,7 @@
 int main()
 {
 
-    double base, altura, retangulo, area, perimetro, diagonal;
+    double base, altura, area, perimetro, diagonal;
 
     printf("Base do retangulo: ");
     scanf("%lf", &base);
